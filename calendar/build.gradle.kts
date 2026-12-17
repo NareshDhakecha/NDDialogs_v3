@@ -9,7 +9,9 @@ android {
             minorApiLevel = 1
         }
     }
-
+    publishing {
+        singleVariant("release")
+    }
     defaultConfig {
         minSdk = 26
 
